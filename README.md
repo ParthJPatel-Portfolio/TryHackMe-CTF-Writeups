@@ -32,8 +32,7 @@ TryHackMe-CTF-Writeups/
 
 | Challenge | Difficulty | Category | Link |
 |-----------|-----------|----------|------|
-| Packed Light (Hacker Holidays #4) | Medium | Network Forensics, Cryptography | [View](https://github.com/ParthJPatel-Portfolio/TryHackMe-CTF-Writeups/blob/main/Hacker%20Holidays%20CTF%20Challenge%20%234%3A%20Packed%20Light.md) |
-
+| Packed Light (Hacker Holidays  Challenge #4) | Medium | Network Forensics, Cryptography | [View](https://github.com/ParthJPatel-Portfolio/TryHackMe-CTF-Writeups/blob/main/Hacker%20Holidays%20CTF%20Challenge%20Room%20Writeups/Challenge%20%234%3A%20Packed%20Light%20Technical%20Writeup.md) |
 ---
 
 ## 🛠️ Skills & Tools
