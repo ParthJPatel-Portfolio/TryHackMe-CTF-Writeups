@@ -3,6 +3,30 @@
 Professional technical writeups for TryHackMe Capture The Flag challenges with detailed methodology, tools used, and key learnings.
 
 ---
+## Repository Structure
+```
+TryHackMe-CTF-Writeups/
+│
+├── README.md (this file)
+│
+├── Hacker Holidays CTF Challenge Room Writeups/
+│   ├── CTF Challenge #4: Packed Light Technical Writeup.md
+│   └── [Additional challenges...]
+│
+├── [Other CTF Series]/
+│   ├── Challenge 1.md
+│   └── [Additional challenges...]
+│
+└── [Category-specific folders as needed]
+    ├── Network Forensics/
+    ├── Cryptography/
+    ├── Web Security/
+    └── ...
+```
+ 
+
+---
+
 
 ## 📋 Challenges
 
@@ -18,7 +42,6 @@ Professional technical writeups for TryHackMe Capture The Flag challenges with d
 
 **Tools:** Wireshark, CyberChef, Python, Linux
 
-Skills and Tools list will be updated as I complete more CTF challenges.
 ---
 
 ## 📖 About These Writeups
