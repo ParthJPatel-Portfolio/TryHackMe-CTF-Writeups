@@ -23,7 +23,8 @@ TryHackMe-CTF-Writeups/
     ├── Web Security/
     └── ...
 ```
- 
+
+Will be updated as I complete more CTF challenges
 
 ---
 
