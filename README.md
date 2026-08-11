@@ -11,17 +11,6 @@ TryHackMe-CTF-Writeups/
 │
 ├── Hacker Holidays CTF Challenge Room Writeups/
 │   ├── CTF Challenge #4: Packed Light Technical Writeup.md
-│   └── [Additional challenges...]
-│
-├── [Other CTF Series]/
-│   ├── Challenge 1.md
-│   └── [Additional challenges...]
-│
-└── [Category-specific folders as needed]
-    ├── Network Forensics/
-    ├── Cryptography/
-    ├── Web Security/
-    └── ...
 ```
 
 Will be updated as I complete more CTF challenges
